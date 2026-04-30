@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "titulo": "Nueva Jornada de Puertas Abiertas",
+    "fecha": "2026-04-15",
+    "contenido": "Ven a conocer nuestras instalaciones el próximo miércoles 15 de marzo de 10:00 hasta las 14:00. Te enseñaremos toda la distribución de aulas,  talleres, salas con ordenadores y espacios de recreo. Además, podrás hablar y preguntar sus dudas directamente al Director. ",
+    "categoria": "Eventos",
+    "importante": true
+  },
+  {
+    "id": 2,
+    "titulo": "Ganadores del Certamen Literario",
+    "fecha": "2026-04-10",
+    "contenido": "Felicitamos a los alumnos de 2º de Bachillerato por ser los primeros en el Certamen Literario, Los alumnos han demostrado una gran actitud durante todo el proyecto literario teniendo la recompensa de ser premiados con 500€ de premio del cual podrán utilizar para material escolar.",
+    "categoria": "Cultura",
+    "importante": false
+  },
+  {
+    "id": 3,
+    "titulo": "Talento castellonense para revolucionar el tratamiento frente a la escoliosis",
+    "fecha": "2025-06-20",
+    "contenido": "El castellonense Pablo Ulldemolins, antiguo alumno del IES El Caminàs, encabeza el equipo que ha desarrollado un dispositivo con sensores para mejorar el seguimiento de los tratamientos contra la desviación de columna en adolescentes",
+    "imagen": "Images/EL doctor alumno del IES la plana.webp",
+    "contenido1": "Un equipo de expertos encabezados por el castellonense Pablo Ulldemolins, han creado un dispositivo con sensores para mejorar el seguimiento de los tratamientos contra la escoliosis idiopática en adolescentes. La desviación de columna de origen desconocido afecta en España a más de 100.000 personas de 10 a 16 años.",
+    "categoria": "Eventos",
+    "importante": true
+  },
+  {
+    "id": 4,
+    "titulo": "Más de 100 alumnos del IES El Caminàs de Castelló adquieren herramientas para prevenir el acoso escolar",
+    "fecha": "2025-01-13",
+    "contenido": "Más de 100 alumnos y alumnas de 1.º de la ESO del IES El Caminàs han participado este martes en la presentación de la campaña 'Código H – Hoy somos héroes', una iniciativa de la concejalía de Familia e Infancia de Castelló destinada a sensibilizar y prevenir el acoso escolar entre alumnado de 8 a 13 años.",
+    "imagen": "Images/15 notas de una noticia del IES.jpg",
+    "contenido1": "Durante la sesión, un agente y una psicóloga especializada han explicado a los estudiantes cómo detectar y actuar frente a situaciones de bullying, y han ofrecido pautas sobre cómo apoyar a compañeros que puedan estar sufriendo acoso.",
+    "categoria": "Eventos",
+    "importante": false
+  }
+]

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>finalActivity</title>
+    <link rel="stylesheet" href="finalActivity.css">
+    <link rel="icon" href="data:,">
+    <meta property="og:title" content="Página de Inicio">
+    <meta property="og:description" content="Página de inicio donde poder entrar en otros apartados de la web">
+    <meta property="og:image" content="URL_de_la_imagen_de_previsualización">
+    <meta property="og:url" content="URL_de_la_página">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="El Caminàs web">
+</head>
+<body>
+ 
+    <header id="main-header">
+        <h1>IES El Caminàs</h1>
+        <nav>
+            <ul>
+                <li><a href="Nuestra Oferta Educativa.html">Nueva Oferta Educativa</a></li>
+                <li><a href="Página de Contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+    <main>
+        <h2>Noticias</h2>
+        <button id="btn-destacar">Destacar Noticias Importantes</button>
+        <div id="contenedor-noticias">
+            <!-- Las noticias se cargan desde app.js -->
+        </div>
+ 
+        <h2>Presentación del IES El Caminàs</h2>
+        <video controls width="1280" height="720" poster="Images/IES Caminàs video portada.png" preload="metadata">
+            <source src="Images/presentación centro.mp4" type="video/mp4">
+            <track kind="captions" src="subtitulos/viaje-es.vtt" srclang="es" label="Español(Leyendas)" default>
+            <track kind="subtitles" src="subtitulos/viaje-en.vtt" srclang="en" label="English">
+            <track kind="subtitles" src="subtitulos/viaje-fr.vtt" srclang="fr" label="Français">
+        </video>
+ 
+    </main>
+ 
+    <footer>
+        <div>
+            <p style="text-align: center;">© 2026 Generalitat</p>
+            <p style="text-align: center;">Conselleria de Educación, Cultura y Universidades</p>
+            <p style="text-align: center;">Aviso legal | Política de Privacidad | Política de Cookies | Mapa web | Contacto | Accesibilidad</p>
+        </div>
+    </footer>
+ 
+    <script type="module" src="app.js"></script>
+ 
+</body>
+</html>
+</body>
