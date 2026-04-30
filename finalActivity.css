@@ -162,7 +162,6 @@ video {
     border-radius: 8px;
 }
  
-/* Botón de destacar noticias */
 #btn-destacar {
     background-color: #fe968a;
     color: #363636;
@@ -178,7 +177,6 @@ video {
     background-color: #f3402c;
 }
  
-/* Clase que añade el JS al pulsar el botón en noticias importantes */
 .noticia-destacada {
     border-left: 5px solid #e74c3c;
     background-color: #fdf0ee;
